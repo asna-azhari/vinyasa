@@ -1,0 +1,280 @@
+{
+  "mpn": "ESP32-C3-MINI-1-H4",
+  "manufacturer": "ESPRESSIF",
+  "package": "WIFIM-SMD_ESP32-C3-MINI-1",
+  "value": "2.4GHz",
+  "source": "easyeda",
+  "verified": true,
+  "pins": [
+    {
+      "number": "1",
+      "name": "GND",
+      "type": "ground"
+    },
+    {
+      "number": "2",
+      "name": "GND",
+      "type": "ground"
+    },
+    {
+      "number": "3",
+      "name": "3V3",
+      "type": "power"
+    },
+    {
+      "number": "4",
+      "name": "NC",
+      "type": "nc"
+    },
+    {
+      "number": "5",
+      "name": "IO2",
+      "type": "bidir"
+    },
+    {
+      "number": "6",
+      "name": "IO3",
+      "type": "bidir"
+    },
+    {
+      "number": "7",
+      "name": "NC",
+      "type": "nc"
+    },
+    {
+      "number": "8",
+      "name": "EN",
+      "type": "input"
+    },
+    {
+      "number": "9",
+      "name": "NC",
+      "type": "nc"
+    },
+    {
+      "number": "10",
+      "name": "NC",
+      "type": "nc"
+    },
+    {
+      "number": "11",
+      "name": "GND",
+      "type": "ground"
+    },
+    {
+      "number": "12",
+      "name": "IO0",
+      "type": "bidir"
+    },
+    {
+      "number": "13",
+      "name": "IO1",
+      "type": "bidir"
+    },
+    {
+      "number": "14",
+      "name": "GND",
+      "type": "ground"
+    },
+    {
+      "number": "15",
+      "name": "NC",
+      "type": "nc"
+    },
+    {
+      "number": "16",
+      "name": "IO10",
+      "type": "bidir"
+    },
+    {
+      "number": "17",
+      "name": "NC",
+      "type": "nc"
+    },
+    {
+      "number": "18",
+      "name": "IO4",
+      "type": "bidir"
+    },
+    {
+      "number": "19",
+      "name": "IO5",
+      "type": "bidir"
+    },
+    {
+      "number": "20",
+      "name": "IO6",
+      "type": "bidir"
+    },
+    {
+      "number": "21",
+      "name": "IO7",
+      "type": "bidir"
+    },
+    {
+      "number": "22",
+      "name": "IO8",
+      "type": "bidir"
+    },
+    {
+      "number": "23",
+      "name": "IO9",
+      "type": "bidir"
+    },
+    {
+      "number": "24",
+      "name": "NC",
+      "type": "nc"
+    },
+    {
+      "number": "25",
+      "name": "NC",
+      "type": "nc"
+    },
+    {
+      "number": "26",
+      "name": "IO18",
+      "type": "bidir"
+    },
+    {
+      "number": "27",
+      "name": "IO19",
+      "type": "bidir"
+    },
+    {
+      "number": "28",
+      "name": "NC",
+      "type": "nc"
+    },
+    {
+      "number": "29",
+      "name": "NC",
+      "type": "nc"
+    },
+    {
+      "number": "30",
+      "name": "RXD0",
+      "type": "bidir"
+    },
+    {
+      "number": "31",
+      "name": "TXD0",
+      "type": "bidir"
+    },
+    {
+      "number": "32",
+      "name": "NC",
+      "type": "nc"
+    },
+    {
+      "number": "33",
+      "name": "NC",
+      "type": "nc"
+    },
+    {
+      "number": "34",
+      "name": "NC",
+      "type": "nc"
+    },
+    {
+      "number": "35",
+      "name": "NC",
+      "type": "nc"
+    },
+    {
+      "number": "36",
+      "name": "GND",
+      "type": "ground"
+    },
+    {
+      "number": "37",
+      "name": "GND",
+      "type": "ground"
+    },
+    {
+      "number": "38",
+      "name": "GND",
+      "type": "ground"
+    },
+    {
+      "number": "39",
+      "name": "GND",
+      "type": "ground"
+    },
+    {
+      "number": "40",
+      "name": "GND",
+      "type": "ground"
+    },
+    {
+      "number": "41",
+      "name": "GND",
+      "type": "ground"
+    },
+    {
+      "number": "42",
+      "name": "GND",
+      "type": "ground"
+    },
+    {
+      "number": "43",
+      "name": "GND",
+      "type": "ground"
+    },
+    {
+      "number": "44",
+      "name": "GND",
+      "type": "ground"
+    },
+    {
+      "number": "45",
+      "name": "GND",
+      "type": "ground"
+    },
+    {
+      "number": "46",
+      "name": "GND",
+      "type": "ground"
+    },
+    {
+      "number": "47",
+      "name": "GND",
+      "type": "ground"
+    },
+    {
+      "number": "48",
+      "name": "GND",
+      "type": "ground"
+    },
+    {
+      "number": "49",
+      "name": "GND",
+      "type": "ground"
+    },
+    {
+      "number": "50",
+      "name": "GND",
+      "type": "ground"
+    },
+    {
+      "number": "51",
+      "name": "GND",
+      "type": "ground"
+    },
+    {
+      "number": "52",
+      "name": "GND",
+      "type": "ground"
+    },
+    {
+      "number": "53",
+      "name": "GND",
+      "type": "ground"
+    }
+  ],
+  "lcsc": "C2934569",
+  "datasheet": {
+    "title": "ESP32-C3-MINI-1 datasheet v2.3, Espressif",
+    "page": "11"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "mpn": "AMS1117-3.3",
+  "manufacturer": "Advanced Monolithic Systems",
+  "package": "SOT-223-3_L6.5-W3.4-P2.30-LS7.0-BR",
+  "source": "easyeda",
+  "verified": true,
+  "pins": [
+    {
+      "number": "1",
+      "name": "GND",
+      "type": "ground"
+    },
+    {
+      "number": "2",
+      "name": "VOUT",
+      "type": "output"
+    },
+    {
+      "number": "3",
+      "name": "VIN",
+      "type": "input"
+    },
+    {
+      "number": "4",
+      "name": "VOUT",
+      "type": "output"
+    }
+  ],
+  "lcsc": "C6186",
+  "datasheet": {
+    "title": "AMS1117, Advanced Monolithic Systems",
+    "page": "1, tab as output: 5"
+  }
+}

@@ -1,0 +1,13 @@
+Vinyasa
+Copyright 2026 Asna Azhari
+
+The schematic layout rules were first developed for HolyLogic EDA Tools, an
+EasyEDA Pro extension by the same author.
+
+The bundle engine/dist/vinyasa.mjs contains third-party libraries and the IBM
+Plex Sans Condensed font. Their licences are in
+engine/dist/THIRD_PARTY_LICENSES.txt.
+
+Part data: JLCEDA/EasyEDA Official Library, https://lceda.cn/ and
+https://easyeda.com. The files in examples/*/parts marked "source": "easyeda"
+hold pin numbers, pin names and part details from that library.

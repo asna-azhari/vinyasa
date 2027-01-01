@@ -1,0 +1,24 @@
+{
+  "mpn": "KT-0603R",
+  "manufacturer": "KENTO",
+  "package": "LED-SMD_L1.6-W0.8-R-RD",
+  "source": "easyeda",
+  "verified": true,
+  "pins": [
+    {
+      "number": "1",
+      "name": "A",
+      "type": "bidir"
+    },
+    {
+      "number": "2",
+      "name": "K",
+      "type": "bidir"
+    }
+  ],
+  "lcsc": "C2286",
+  "datasheet": {
+    "title": "KT-0603R specification, KENTO",
+    "page": "2"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "vinyasa",
+  "description": "Schematic PDFs from a plain request",
+  "owner": { "name": "Asna Azhari" },
+  "plugins": [
+    {
+      "name": "vinyasa",
+      "source": "./",
+      "description": "Draws reviewable schematic PDFs from a plain request."
+    }
+  ]
+}

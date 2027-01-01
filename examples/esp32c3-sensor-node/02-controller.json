@@ -1,0 +1,29 @@
+{
+  "title": "Controller and Sensor",
+  "components": [
+    {"ref": "R3", "lcsc": "C25804", "value": "10k", "group": "RESET & BOOT", "pins": {"1": "+3V3", "2": "EN"}},
+    {"ref": "C6", "lcsc": "C15849", "value": "1uF", "group": "RESET & BOOT", "pins": {"1": "EN", "2": "GND"}},
+    {"ref": "SW1", "lcsc": "C720477", "value": "RESET", "group": "RESET & BOOT", "pins": {"1": "EN", "2": "GND"}},
+    {"ref": "R4", "lcsc": "C25804", "value": "10k", "group": "RESET & BOOT", "pins": {"1": "+3V3", "2": "BOOT"}},
+    {"ref": "SW2", "lcsc": "C720477", "value": "BOOT", "group": "RESET & BOOT", "pins": {"1": "BOOT", "2": "GND"}},
+    {"ref": "U2", "lcsc": "C2934569", "group": "ESP32-C3 MODULE", "pins": {"1": "GND", "2": "GND", "3": "+3V3", "4": "NC", "5": "STRAP_IO2", "6": "ADC_VBUS", "7": "NC", "8": "EN", "9": "NC", "10": "NC", "11": "GND", "12": "NC", "13": "NC", "14": "GND", "15": "NC", "16": "LED_CTRL", "17": "NC", "18": "I2C_SDA", "19": "ACC_INT1", "20": "I2C_SCL", "21": "NC", "22": "STRAP_IO8", "23": "BOOT", "24": "NC", "25": "NC", "26": "USB_DN", "27": "USB_DP", "28": "NC", "29": "NC", "30": "NC", "31": "NC", "32": "NC", "33": "NC", "34": "NC", "35": "NC", "36": "GND", "37": "GND", "38": "GND", "39": "GND", "40": "GND", "41": "GND", "42": "GND", "43": "GND", "44": "GND", "45": "GND", "46": "GND", "47": "GND", "48": "GND", "49": "GND", "50": "GND", "51": "GND", "52": "GND", "53": "GND"}},
+    {"ref": "C4", "lcsc": "C19702", "value": "10uF/10V", "group": "ESP32-C3 MODULE", "pins": {"1": "+3V3", "2": "GND"}},
+    {"ref": "C5", "lcsc": "C14663", "value": "100nF", "group": "ESP32-C3 MODULE", "pins": {"1": "+3V3", "2": "GND"}},
+    {"ref": "R11", "lcsc": "C25804", "value": "10k", "group": "BOOT STRAPS", "pins": {"1": "STRAP_IO2", "2": "+3V3"}},
+    {"ref": "R12", "lcsc": "C25804", "value": "10k", "group": "BOOT STRAPS", "pins": {"1": "STRAP_IO8", "2": "+3V3"}},
+    {"ref": "R5", "lcsc": "C21190", "value": "1k", "group": "STATUS LED", "pins": {"1": "LED_CTRL", "2": "LED_A"}},
+    {"ref": "D1", "symbol": "LED", "lcsc": "C2286", "value": "RED", "group": "STATUS LED", "pins": {"1": "LED_A", "2": "GND"}},
+    {"ref": "R9", "lcsc": "C105871", "value": "4.7k", "group": "ACCELEROMETER", "pins": {"1": "I2C_SCL", "2": "+3V3"}},
+    {"ref": "R10", "lcsc": "C105871", "value": "4.7k", "group": "ACCELEROMETER", "pins": {"1": "I2C_SDA", "2": "+3V3"}},
+    {"ref": "U3", "lcsc": "C189624", "group": "ACCELEROMETER", "pins": {"1": "I2C_SCL", "2": "+3V3", "3": "GND", "4": "I2C_SDA", "5": "NC", "6": "GND", "7": "GND", "8": "GND", "9": "+3V3", "10": "+3V3", "11": "NC", "12": "ACC_INT1"}},
+    {"ref": "C8", "lcsc": "C14663", "value": "100nF", "group": "ACCELEROMETER", "pins": {"1": "+3V3", "2": "GND"}},
+    {"ref": "C9", "lcsc": "C19702", "value": "10uF/10V", "group": "ACCELEROMETER", "pins": {"1": "+3V3", "2": "GND"}}
+  ],
+  "notes": [
+    {"group": "RESET & BOOT", "text": "R3 x C6 = 10k x 1uF = 10 ms, the delay recommended for EN.", "source": "ESP32-C3-MINI-1 datasheet v2.3 p.34"},
+    {"group": "BOOT STRAPS", "text": "Download mode needs IO8 high while IO9 (BOOT) is low, and IO8 floats by default. A pull-up on IO2 is recommended against glitches.", "source": "ESP32-C3-MINI-1 datasheet v2.3 p.13"},
+    {"group": "STATUS LED", "text": "(3.3 - 1.8 to 2.4) V / 1k = 0.9 to 1.5 mA.", "source": "KT-0603R specification p.3"},
+    {"group": "ACCELEROMETER", "text": "CS high selects I2C. SA0 to ground sets the lowest address bit to 0. RES must go to ground.", "source": "LIS2DW12 DS11811 rev 9 p.4"},
+    {"group": "ACCELEROMETER", "text": "C8 and C9 belong as close as possible to pin 9 (VDD).", "source": "LIS2DW12 DS11811 rev 9 p.19"}
+  ]
+}

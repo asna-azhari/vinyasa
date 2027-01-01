@@ -1,0 +1,8 @@
+{
+  "title": "5 V to 3.3 V Linear Regulator",
+  "revision": "A",
+  "date": "2026-12-27",
+  "author": "Asna Azhari",
+  "status": "DRAFT",
+  "pages": ["01-regulator.json"]
+}

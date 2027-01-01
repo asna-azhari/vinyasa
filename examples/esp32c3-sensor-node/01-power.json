@@ -1,0 +1,22 @@
+{
+  "title": "Power Input",
+  "components": [
+    {"ref": "J1", "lcsc": "C165948", "value": "USB-C 16P", "group": "USB-C INPUT", "pins": {"A1B12": "GND", "B1A12": "GND", "A4B9": "VBUS", "B4A9": "VBUS", "A5": "USB_CC1", "B5": "USB_CC2", "A6": "USB_DP", "B6": "USB_DP", "A7": "USB_DN", "B7": "USB_DN", "A8": "NC", "B8": "NC", "1": "GND", "2": "GND", "3": "GND", "4": "GND"}},
+    {"ref": "C1", "lcsc": "C19702", "value": "10uF/10V", "group": "USB-C INPUT", "pins": {"1": "VBUS", "2": "GND"}},
+    {"ref": "R1", "lcsc": "C105872", "value": "5.1k", "group": "USB-C INPUT", "pins": {"1": "USB_CC1", "2": "GND"}},
+    {"ref": "R2", "lcsc": "C105872", "value": "5.1k", "group": "USB-C INPUT", "pins": {"1": "USB_CC2", "2": "GND"}},
+    {"ref": "U1", "lcsc": "C50936", "group": "REGULATOR 3V3", "pins": {"1": "GND", "2": "VBUS", "3": "+3V3"}},
+    {"ref": "C2", "lcsc": "C19702", "value": "10uF/10V", "group": "REGULATOR 3V3", "pins": {"1": "+3V3", "2": "GND"}},
+    {"ref": "C3", "lcsc": "C14663", "value": "100nF", "group": "REGULATOR 3V3", "pins": {"1": "+3V3", "2": "GND"}},
+    {"ref": "R6", "lcsc": "C25804", "value": "10k", "group": "VBUS SENSE", "pins": {"1": "VBUS", "2": "SENSE_VBUS"}},
+    {"ref": "R7", "lcsc": "C105872", "value": "5.1k", "group": "VBUS SENSE", "pins": {"1": "SENSE_VBUS", "2": "GND"}},
+    {"ref": "C7", "lcsc": "C14663", "value": "100nF", "group": "VBUS SENSE", "pins": {"1": "SENSE_VBUS", "2": "GND"}},
+    {"ref": "R8", "lcsc": "C21190", "value": "1k", "group": "VBUS SENSE", "pins": {"1": "SENSE_VBUS", "2": "ADC_VBUS"}}
+  ],
+  "notes": [
+    {"group": "USB-C INPUT", "text": "5.1k from each CC pin to ground marks the board as a 5 V sink; without them a USB-C source keeps VBUS off."},
+    {"group": "REGULATOR 3V3", "text": "The module asks for a supply of at least 0.5 A, which is all an HT7833 can give. Dissipation at 335 mA (Wi-Fi TX peak): (5.0 - 3.3) V x 0.335 A = 0.57 W. SOT-89 is said to allow 0.50 W at 25 C (HT78xx, to be confirmed in the datasheet), or 0.29 A on average: fine for short bursts, not for continuous transmission.", "source": "ESP32-C3-MINI-1 datasheet v2.3 p.21; ESP32-C3 datasheet v2.5 p.57"},
+    {"group": "VBUS SENSE", "text": "ADC_VBUS = VBUS x 5.1 / (10 + 5.1): 1.69 V at 5.0 V, 1.86 V at 5.5 V. The ADC measures up to 2.5 V.", "source": "ESP32-C3 datasheet v2.5 p.57, ATTEN3"},
+    {"group": "VBUS SENSE", "text": "R8 limits the current if the pin is ever driven as an output."}
+  ]
+}

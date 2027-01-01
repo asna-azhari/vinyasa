@@ -1,0 +1,21 @@
+{
+  "mpn": "0603WAF1001T5E",
+  "manufacturer": "UNI-ROYAL",
+  "package": "R0603",
+  "value": "1kΩ",
+  "source": "easyeda",
+  "verified": false,
+  "pins": [
+    {
+      "number": "1",
+      "name": "1",
+      "type": "bidir"
+    },
+    {
+      "number": "2",
+      "name": "2",
+      "type": "bidir"
+    }
+  ],
+  "lcsc": "C21190"
+}

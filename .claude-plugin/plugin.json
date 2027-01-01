@@ -1,0 +1,8 @@
+{
+  "name": "vinyasa",
+  "version": "0.1.0",
+  "description": "Draws reviewable schematic PDFs from a plain request: Claude writes the netlist, the engine does the layout, wiring and checks.",
+  "author": { "name": "Asna Azhari" },
+  "license": "Apache-2.0",
+  "keywords": ["schematic", "electronics", "circuit", "netlist", "pdf", "hardware"]
+}

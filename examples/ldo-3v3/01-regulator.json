@@ -1,0 +1,15 @@
+{
+  "title": "Regulator",
+  "components": [
+    {"ref": "C1", "lcsc": "C19702", "value": "10uF/10V", "group": "REGULATOR 3V3", "pins": {"1": "+5V", "2": "GND"}},
+    {"ref": "U1", "lcsc": "C6186", "group": "REGULATOR 3V3", "pins": {"1": "GND", "2": "+3V3", "3": "+5V", "4": "+3V3"}},
+    {"ref": "C2", "symbol": "CP", "value": "22uF/10V TANT", "group": "REGULATOR 3V3", "pins": {"+": "+3V3", "-": "GND"}},
+    {"ref": "C3", "lcsc": "C14663", "value": "100nF", "group": "REGULATOR 3V3", "pins": {"1": "+3V3", "2": "GND"}}
+  ],
+  "notes": [
+    {"group": "REGULATOR 3V3", "text": "22uF tantalum on the output keeps the regulator stable under all operating conditions.", "source": "AMS1117 datasheet p.4"},
+    {"group": "REGULATOR 3V3", "text": "Headroom: 5.0 - 3.3 = 1.7 V, against a dropout of 1.3 V at most at 0.8 A.", "source": "AMS1117 datasheet p.3"},
+    {"group": "REGULATOR 3V3", "text": "The load must draw at least 10 mA for the output to stay in regulation.", "source": "AMS1117 datasheet p.3"},
+    {"group": "REGULATOR 3V3", "text": "Dissipation at 0.5 A: 1.7 V x 0.5 A = 0.85 W, about 38 C above ambient at 45 C/W, which needs a good copper area under the tab.", "source": "AMS1117 datasheet p.5"}
+  ]
+}

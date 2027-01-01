@@ -1,0 +1,8 @@
+{
+  "title": "ESP32-C3 Sensor Node",
+  "revision": "A",
+  "date": "2026-12-27",
+  "author": "Asna Azhari",
+  "status": "DRAFT",
+  "pages": ["01-power.json", "02-controller.json"]
+}

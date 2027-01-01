@@ -1,0 +1,21 @@
+{
+  "mpn": "RC0402FR-074K7L",
+  "manufacturer": "YAGEO",
+  "package": "R0402",
+  "value": "4.7kΩ",
+  "source": "easyeda",
+  "verified": false,
+  "pins": [
+    {
+      "number": "1",
+      "name": "1",
+      "type": "bidir"
+    },
+    {
+      "number": "2",
+      "name": "2",
+      "type": "bidir"
+    }
+  ],
+  "lcsc": "C105871"
+}

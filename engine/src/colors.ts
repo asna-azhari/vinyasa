@@ -1,0 +1,9 @@
+export const BODY = '#7a1c1c';
+export const BODY_FILL = '#fffdf0';
+export const TEXT = '#1b1b1b';
+export const PIN_NUMBER = '#7a1c1c';
+export const WIRE = '#0b6b3a';
+export const NET = '#17389c';
+export const FRAME = '#333333';
+export const MUTED = '#666666';
+export const ALERT = '#b00020';

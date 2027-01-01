@@ -1,0 +1,8 @@
+ESP32-C3 Sensor Node, revision A
+
+Errors: 0
+
+Warnings: 3
+  - UNVERIFIED C50936: pinout of HT7833 not checked against its datasheet
+  - EASYEDA_SPLIT USB_DP crosses pages; if this JSON is imported into EasyEDA, check that its wire carries the name there
+  - EASYEDA_SPLIT USB_DN crosses pages; if this JSON is imported into EasyEDA, check that its wire carries the name there
