@@ -10,10 +10,10 @@ A language model is good at deciding *what connects to what* and bad at guessing
 
 ## Install
 
-You need [Node.js](https://nodejs.org) 20 or newer. Clone or download this repository, then in Claude Code:
+You need [Node.js](https://nodejs.org) 20 or newer. In Claude Code:
 
 ```
-/plugin marketplace add <path to the vinyasa folder>
+/plugin marketplace add asna-azhari/vinyasa
 /plugin install vinyasa@vinyasa
 ```
 
