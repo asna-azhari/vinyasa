@@ -13,7 +13,7 @@ A language model is good at deciding *what connects to what* and bad at guessing
 You need [Node.js](https://nodejs.org) 20 or newer. In Claude Code:
 
 ```
-/plugin marketplace add asna-azhari/vinyasa
+/plugin marketplace add holy-logic/vinyasa
 /plugin install vinyasa@vinyasa
 ```
 
